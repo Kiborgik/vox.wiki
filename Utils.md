@@ -50,8 +50,8 @@
 
 > `Liquidity rewards`
 
-## Тест быстрого квадратного корня 
-* на python3 `programs\util\test_sqrt.py`
+## Получение ключа разработчика для конфигурации ноды без регистрации в блокчейне 
+* на c++ `programs\util\get_dev_key.cpp`
 ## Тест быстрого квадратного корня 
 * на python3 `programs\util\test_sqrt.py`
 ## Тест быстрого квадратного корня 
