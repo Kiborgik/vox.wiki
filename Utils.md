@@ -10,7 +10,7 @@
 ## Создание файловой базы нового плагина основываясь на имени провайдера и его названии
 * на python3 `programs\util\newplugin.py provider_name plugin_name`
 ## Построение графика "10-year supply projection"
-* создает json файл с данными код на с++ `inflation_model.cpp`
+* создаем текстовый файл с данными для обработки - код на с++ `programs\util\inflation_model.cpp`
 > Explanation of output
 
 > {"rvec":["929159090641","8360617424769","929159090641","8360617424769","197985103985","1780051544865","195077031513","1755693283617","179687790278","1615357001502"],"b":68585000,"s":"24303404786580"}
@@ -38,7 +38,8 @@
 > - Interest paid to SBD not modeled (raises STEEM supply, medium)
 > - Lost / forgotten private keys / wallets and deliberate burning of STEEM not modeled (lowers STEEM supply, unknown but likely small)
 > - Possible bugs or mismatches with implementation (unknown)  
-* обрабатывает и переводит график в картинку png код на python3 `programs\util\inflation_plot.py`
+
+* обрабатывает и переводит график в картинку png код на python3 `programs\util\inflation_plot.py путькфайлу`
 
 > `Total Supply`
 
