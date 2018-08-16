@@ -39,7 +39,8 @@
 > `Producer_rewards`
 
 > `Vesting rewards`
-![](https://drive.google.com/open?id=1VEsNU3Vxz1I3QW8gwiSDLTL9-YGATIav)
+
+![](https://lh6.googleusercontent.com/0yntJWqkkN23P8PexP-dAD2uFMeweVvWh0nH08GoruD8LIVKO2lpDC3F7nQD3RPxGFRw2GLwVHpPcaJNUvTZ=w2560-h974-rw)
 
 ## Получение ключа разработчика для конфигурации ноды без регистрации в блокчейне 
 * на c++ `programs\util\get_dev_key.cpp`
