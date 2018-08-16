@@ -1,12 +1,5 @@
 # Утилиты
-## Тест быстрого квадратного корня 
-* на python3 `programs\util\test_sqrt.py`
-* на c++ `programs\util\test_sqrt.cpp`
-## Тест создания соли для пароля
-* на python3 `programs\util\saltpass.py`
-## Получение текущей схемы базы данных блокчейна
-* на python3 `programs\util\pretty_schema.py`
-* на c++ `programs\util\schema_test.cpp`
+
 ## Создание файловой базы нового плагина основываясь на имени провайдера и его названии
 * на python3 `programs\util\newplugin.py provider_name plugin_name`
 ## Построение графика "10-year supply projection"
@@ -87,7 +80,7 @@
 > };
 ## Тесты для блоков (witness)
 * на с++ `programs\util\test_block_log.cpp`
-## Тесты fixed string
+## Тесты fixed string (shared_string is a string type placeable in shared memory)
 * на с++ `programs\util\test_fixed_string.cpp`
 > root@kiborgik:/home/kiborgik# test_fixed_string
 > - setting up LUT's
@@ -100,10 +93,13 @@
 > - checking conversions, size(), comparison operators
 > - test_fixed_string_32 found 0 errors
 
-
-## Подпись транзикации
-* на с++ `programs\util\sign_transaction.cpp`
-## Подпись транзикации
-* на с++ `programs\util\sign_transaction.cpp`
-## Подпись транзикации
-* на с++ `programs\util\sign_transaction.cpp`
+## Тест shared mem
+* на с++ `programs\util\test_shared_mem.cpp`
+## Тест быстрого квадратного корня 
+* на python3 `programs\util\test_sqrt.py`
+* на c++ `programs\util\test_sqrt.cpp`
+## Тест создания соли для пароля
+* на python3 `programs\util\saltpass.py`
+## Получение текущей схемы базы данных блокчейна
+* на python3 `programs\util\pretty_schema.py`
+* на c++ `programs\util\schema_test.cpp`
