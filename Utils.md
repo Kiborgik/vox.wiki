@@ -55,7 +55,55 @@
 > root@kiborgik:/home/kiborgik# get_dev_key wxyz- owner-5
 > [{"private_key":"5KJZnAJLuCNnGV7McZuFB6D2Q4ntA1XjVLd6u1k7a**********","public_key":"VOX6YoHyPyqeHgbs6zXd3eZHVheeT4F2BVD5PGr7VRg**********"}
 
-## Тест быстрого квадратного корня 
-* на python3 `programs\util\test_sqrt.py`
-## Тест быстрого квадратного корня 
-* на python3 `programs\util\test_sqrt.py`
+## Подпись блока 
+* на с++ `programs\util\sign_digest.cpp`
+> struct signing_request
+> {
+>    fc::sha256                         dig;
+>    std::string                        wif;
+> };
+
+> struct signing_result
+> {
+>    fc::sha256                         dig;
+>    steemit::protocol::public_key_type key;
+>    steemit::protocol::signature_type  sig;
+> };
+## Подпись транзикации
+* на с++ `programs\util\sign_transaction.cpp`
+> struct tx_signing_request
+> {
+>    steemit::protocol::transaction     tx;
+>    std::string                        wif;
+> };
+
+> struct tx_signing_result
+> {
+>    steemit::protocol::transaction     tx;
+>    fc::sha256                         digest;
+>    fc::sha256                         sig_digest;
+>    steemit::protocol::public_key_type key;
+>    steemit::protocol::signature_type  sig;
+> };
+## Тесты для блоков (witness)
+* на с++ `programs\util\test_block_log.cpp`
+## Тесты fixed string
+* на с++ `programs\util\test_fixed_string.cpp`
+> root@kiborgik:/home/kiborgik# test_fixed_string
+> - setting up LUT's
+> - checking conversions, size(), comparison operators
+> - test_fixed_string_16 found 0 errors
+> - setting up LUT's
+> - checking conversions, size(), comparison operators
+> - test_fixed_string_24 found 0 errors
+> - setting up LUT's
+> - checking conversions, size(), comparison operators
+> - test_fixed_string_32 found 0 errors
+
+
+## Подпись транзикации
+* на с++ `programs\util\sign_transaction.cpp`
+## Подпись транзикации
+* на с++ `programs\util\sign_transaction.cpp`
+## Подпись транзикации
+* на с++ `programs\util\sign_transaction.cpp`
