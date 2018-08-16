@@ -25,7 +25,7 @@
 
 > - Missed blocks not modeled (lowers VOX supply, small)
 > - Miner queue length very approximately modeled (assumed to go to 100 during the first blocks and then stay there) (may lower or raise VOX supply, very small)
-> - Creation / destruction of VOX used to back GOLD not modeled (moves VOX supply in direction opposite to changes in dollar value of 1 STEEM, large)
+> - Creation / destruction of VOX used to back GOLD not modeled (moves VOX supply in direction opposite to changes in dollar value of 1 VOX, large)
 > - Interest paid to GOLD not modeled (raises VOX supply, medium)
 > - Lost / forgotten private keys / wallets and deliberate burning of VOX not modeled (lowers VOX supply, unknown but likely small)
 > - Possible bugs or mismatches with implementation (unknown)  
@@ -39,7 +39,7 @@
 > `Producer_rewards`
 
 > `Vesting rewards`
-
+* Пример работы
 ![](https://lh6.googleusercontent.com/0yntJWqkkN23P8PexP-dAD2uFMeweVvWh0nH08GoruD8LIVKO2lpDC3F7nQD3RPxGFRw2GLwVHpPcaJNUvTZ=w2560-h974-rw)
 
 ## Получение ключа разработчика для конфигурации ноды без регистрации в блокчейне 
