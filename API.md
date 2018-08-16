@@ -2,7 +2,9 @@
 * `https://vox.community:9000` (не работает через curl)
 * `ws://vox.community:8090`
 # blockchain
+* Один из способов быстро узнать текущий API блокчейна
 > root@kiborgik:/home/kiborgik/vox/programs/js_operation_serializer# ./js_operation_serializer
+
 > ChainTypes.operations=
 >     steemit_protocol::vote: 0
 >     steemit_protocol::comment: 1
