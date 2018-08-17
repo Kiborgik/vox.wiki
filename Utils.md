@@ -14,8 +14,6 @@
 > - Vesting rewards balancing content rewards
 > - Producer rewards
 > - Vesting rewards balancing producer rewards
-> - Liquidity rewards
-> - Vesting rewards balancing liquidity rewards
 
 > b is block number
 > s is total supply
