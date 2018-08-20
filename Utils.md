@@ -36,7 +36,8 @@
 
 >       `Vesting rewards`
 * Пример работы
-![](https://lh6.googleusercontent.com/0yntJWqkkN23P8PexP-dAD2uFMeweVvWh0nH08GoruD8LIVKO2lpDC3F7nQD3RPxGFRw2GLwVHpPcaJNUvTZ=w2560-h974-rw)
+
+![](https://media.discordapp.net/attachments/323386449519181825/480015366219628548/supply10y.png?width=768&height=454)
 
 ## Получение ключа разработчика для конфигурации ноды без регистрации в блокчейне 
 * на c++ `programs\util\get_dev_key.cpp`
