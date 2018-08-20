@@ -28,13 +28,6 @@
 
 * обрабатывает и переводит график в картинку png код на python3 `programs\util\inflation_plot.py путькфайлу`
 
->       `Total Supply`
-
->       `Content rewards`
-
->       `Producer_rewards`
-
->       `Vesting rewards`
 * Пример работы
 
 ![](https://media.discordapp.net/attachments/323386449519181825/480015366219628548/supply10y.png?width=768&height=454)
