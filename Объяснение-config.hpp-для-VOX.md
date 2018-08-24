@@ -37,12 +37,13 @@
 >     STEEMIT_ACCOUNT_RECOVERY_REQUEST_EXPIRATION_PERIOD  fc::days(1)
 >     STEEMIT_OWNER_UPDATE_LIMIT                          fc::minutes(60)
 >     STEEMIT_OWNER_AUTH_HISTORY_TRACKING_START_BLOCK_NUM 1
-
+* Генерация блоков
 >     STEEMIT_BLOCK_INTERVAL                  3
 >     STEEMIT_BLOCKS_PER_YEAR                 (365*24*60*60/STEEMIT_BLOCK_INTERVAL)
 >     STEEMIT_BLOCKS_PER_DAY                  (24*60*60/STEEMIT_BLOCK_INTERVAL)
 >     STEEMIT_START_VESTING_BLOCK             (1)
 >     STEEMIT_START_MINER_VOTING_BLOCK        (1)
+* Аккаунты фондов премейнинга
 >     STEEMIT_FUND_1							"fund.team"
 >     STEEMIT_FUND_2							"fund.witnesses"
 >     STEEMIT_FUND_3							"fund.common"
@@ -50,84 +51,92 @@
 >     STEEMIT_INIT_MINER_NAME                 "initminer"
 >     STEEMIT_NUM_INIT_MINERS                 21
 >     STEEMIT_INIT_TIME                       (fc::time_point_sec());
-
+* Максимально делегатов
 >     STEEMIT_MAX_WITNESSES                   21
-
+* Настройки делегатов
 >     STEEMIT_MAX_VOTED_WITNESSES_HF0         19
 >     STEEMIT_MAX_MINER_WITNESSES_HF0         1
 >     STEEMIT_MAX_RUNNER_WITNESSES_HF0        1
-
 >     STEEMIT_MAX_VOTED_WITNESSES_HF17        20
 >     STEEMIT_MAX_MINER_WITNESSES_HF17        0
 >     STEEMIT_MAX_RUNNER_WITNESSES_HF17       1
-
+* Сколько нужно делегатов для поддержки хардфорка
 >     STEEMIT_HARDFORK_REQUIRED_WITNESSES     17 // 17 of the 21 dpos witnesses (20 elected and 1 virtual time) required for hardfork. This guarantees 75% participation on all subsequent rounds.
+* Время до устаревания транзикации
 >     STEEMIT_MAX_TIME_UNTIL_EXPIRATION       (60*60) // seconds,  aka: 1 hour
+* Максимальный размер записи в блок (в самом блокчейне ограничение стоит 8к)
 >     STEEMIT_MAX_MEMO_SIZE                   2048
+* Максимальная глубина рекурсии прокси (подробнее в реализации account_witness_proxy_evaluator::do_apply)
 >     STEEMIT_MAX_PROXY_RECURSION_DEPTH       4
+* Настройки депозита
 >     STEEMIT_VESTING_WITHDRAW_INTERVALS_PRE_HF_16 104
 >     STEEMIT_VESTING_WITHDRAW_INTERVALS      1
->     STEEMIT_VESTING_WITHDRAW_INTERVAL_SECONDS (60*60*24*3) /// 1 week per interval
+>     STEEMIT_VESTING_WITHDRAW_INTERVAL_SECONDS (60*60*24*3) /// 3 дня per interval
 >     STEEMIT_MAX_WITHDRAW_ROUTES             10
 >     STEEMIT_SAVINGS_WITHDRAW_TIME        	(fc::days(3))
 >     STEEMIT_SAVINGS_WITHDRAW_REQUEST_LIMIT  100
+* Настройки регенерации голосов
 >     STEEMIT_VOTE_REGENERATION_SECONDS       (60*60*24) // 1 day
 >     STEEMIT_MAX_VOTE_CHANGES                5
 >     STEEMIT_REVERSE_AUCTION_WINDOW_SECONDS  (60*30) /// 30 minutes
 >     STEEMIT_MIN_VOTE_INTERVAL_SEC           3
 >     STEEMIT_VOTE_DUST_THRESHOLD             (50000000)
-
+* Настройки времени ответа
 >     STEEMIT_MIN_ROOT_COMMENT_INTERVAL       (fc::seconds(60*5)) // 5 minutes
 >     STEEMIT_MIN_REPLY_INTERVAL              (fc::seconds(20)) // 20 seconds
+* Настройки постов
 >     STEEMIT_POST_AVERAGE_WINDOW             (60*60*24u) // 1 day
 >     STEEMIT_POST_MAX_BANDWIDTH              (2*STEEMIT_100_PERCENT) // 4 posts per 1 days, average 1 every 12 hours
 >     STEEMIT_POST_WEIGHT_CONSTANT            (uint64_t(STEEMIT_POST_MAX_BANDWIDTH) * STEEMIT_POST_MAX_BANDWIDTH)
-
+* Количество возможных голосов за делегата на аккаунт
 >     STEEMIT_MAX_ACCOUNT_WITNESS_VOTES       7
-
+* Проценты
 >     STEEMIT_100_PERCENT                     10000
 >     STEEMIT_1_PERCENT                       (STEEMIT_100_PERCENT/100)
 >     STEEMIT_1_TENTH_PERCENT                 (STEEMIT_100_PERCENT/1000)
+* В ВОКСе не используется
 >     STEEMIT_DEFAULT_SBD_INTEREST_RATE       (0) ///< 10% APR
-
+* Настройки модели инфляции
 >     STEEMIT_INFLATION_RATE_START_PERCENT    (950) // Fixes block 7,000,000 to 9.5%
 >     STEEMIT_INFLATION_RATE_STOP_PERCENT     (95) // 0.95%
 >     STEEMIT_INFLATION_NARROWING_PERIOD      (250000) // Narrow 0.01% every 250k blocks
->     STEEMIT_CONTENT_REWARD_PERCENT          (60*STEEMIT_1_PERCENT) //75% of inflation, 7.125% inflation
->     STEEMIT_VESTING_FUND_PERCENT            (30*STEEMIT_1_PERCENT) //15% of inflation, 1.425% inflation
-
+>     STEEMIT_CONTENT_REWARD_PERCENT          (60*STEEMIT_1_PERCENT) //60% of inflation 
+>     STEEMIT_VESTING_FUND_PERCENT            (30*STEEMIT_1_PERCENT) //30% of inflation
+* Настройки майнинга (в ВОКСЕ не используется)
 >     STEEMIT_MINER_PAY_PERCENT               (STEEMIT_1_PERCENT) // 1%
 >     STEEMIT_MIN_RATION                      100000
 >     STEEMIT_MAX_RATION_DECAY_RATE           (1000000)
 >     STEEMIT_FREE_TRANSACTIONS_WITH_NEW_ACCOUNT 100
-
+* Настройки пропускной способности
 >     STEEMIT_BANDWIDTH_AVERAGE_WINDOW_SECONDS (60*60*24*1) ///< 1 week
 >     STEEMIT_BANDWIDTH_PRECISION             (uint64_t(1000000)) ///< 1 million
 >     STEEMIT_MAX_COMMENT_DEPTH_PRE_HF17      6
 >     STEEMIT_MAX_COMMENT_DEPTH               0xffff // 64k
 >     STEEMIT_SOFT_MAX_COMMENT_DEPTH          0xff // 255
+* В ВОКСе увеличена пропускная способность из-за начального премайнинга для фондов
 >     STEEMIT_VEST_FACTOR						uint64_t(1000000)		
-
+* Максимальное значение до которого может расти reserve ratio для алгоритма консенсуса делегатов
 >     STEEMIT_MAX_RESERVE_RATIO               (20000)
-
+* Настройки создания аккаунтов с делегатством (подробнее в steam_evalutor.cpp)
 >     STEEMIT_CREATE_ACCOUNT_WITH_STEEM_MODIFIER 30
 >     STEEMIT_CREATE_ACCOUNT_DELEGATION_RATIO    5
 >     STEEMIT_CREATE_ACCOUNT_DELEGATION_TIME     fc::days(30)
-
+* Настройки майнинга, в ВОКСе не используется
 >     STEEMIT_MINING_REWARD                   asset( 1000, STEEM_SYMBOL )
 >     STEEMIT_EQUIHASH_N                      140
 >     STEEMIT_EQUIHASH_K                      6
-
+* Настройки ликвидности (не используется)
 >     STEEMIT_LIQUIDITY_TIMEOUT_SEC           (fc::seconds(0)) // After one week volume is set to 0
 >     STEEMIT_MIN_LIQUIDITY_REWARD_PERIOD_SEC (fc::seconds(60)) // 1 minute required on books to receive volume
 >     STEEMIT_LIQUIDITY_REWARD_PERIOD_SEC     (60*60)
 >     STEEMIT_LIQUIDITY_REWARD_BLOCKS         (STEEMIT_LIQUIDITY_REWARD_PERIOD_SEC/STEEMIT_BLOCK_INTERVAL)
 >     STEEMIT_MIN_LIQUIDITY_REWARD            (asset( 1000*STEEMIT_LIQUIDITY_REWARD_BLOCKS, STEEM_SYMBOL )) // Minumum reward to be paid out to liquidity providers
+* Минимальные награды за деятельность
 >     STEEMIT_MIN_CONTENT_REWARD              STEEMIT_MINING_REWARD
 >     STEEMIT_MIN_CURATE_REWARD               STEEMIT_MINING_REWARD
 >     STEEMIT_MIN_PRODUCER_REWARD             STEEMIT_MINING_REWARD
 >     STEEMIT_MIN_POW_REWARD                  STEEMIT_MINING_REWARD
-
+* Вызов аккаунта
 >     STEEMIT_ACTIVE_CHALLENGE_FEE            asset( 2000, STEEM_SYMBOL )
 >     STEEMIT_OWNER_CHALLENGE_FEE             asset( 30000, STEEM_SYMBOL )
 >     STEEMIT_ACTIVE_CHALLENGE_COOLDOWN       fc::days(1)
