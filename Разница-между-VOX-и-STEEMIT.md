@@ -98,6 +98,15 @@
 
 добавлено формирование параметра эмиссии GOLD
 `remain_gold_emission_in_blocks`
+>      if (dgp.head_block_number <= STEEMIT_BLOCK_STOP_PRINT_SBD_1ST)
+>       {
+>          dgp.sbd_print_rate = STEEMIT_100_PERCENT;
+>       }
+>       else 
+>       {
+>          dgp.sbd_print_rate = 0;
+>       }
+> 
 
 ## `\libraries\chain\steem_evaluator.cpp`
 удалена возможность передачи `steem_amount`(базового токена)
